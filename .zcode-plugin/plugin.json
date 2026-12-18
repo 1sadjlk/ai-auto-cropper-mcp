@@ -1,0 +1,13 @@
+{
+  "name": "ai-auto-cropper",
+  "version": "1.0.0",
+  "icon": "assets/icon.png",
+  "author": "AI Auto Cropper",
+  "homepage": "https://aiautocropper.com",
+  "description": "Free remote MCP server & local web tools to split album scans and trim photo borders.",
+  "description_i18n": {
+    "en": "Free remote MCP server & local web tools to split album scans and trim photo borders.",
+    "zh-CN": "免费远程 MCP 服务与本地浏览器裁剪工具，自动拆分相册扫描件并去除白边黑边。"
+  },
+  "mcpServers": "./.mcp.json"
+}

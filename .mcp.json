@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aiautocropper": {
+      "type": "http",
+      "url": "https://aiautocropper.com/mcp"
+    }
+  }
+}

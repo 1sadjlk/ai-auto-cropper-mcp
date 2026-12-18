@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aiautocropper/ai-auto-cropper",
+  "title": "AI Auto Cropper MCP Server",
+  "description": "Free remote MCP server & local web tools to split album scans and trim photo borders.",
+  "version": "1.0.0",
+  "websiteUrl": "https://aiautocropper.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aiautocropper.com/mcp"
+    }
+  ]
+}

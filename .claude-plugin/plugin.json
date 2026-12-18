@@ -1,0 +1,28 @@
+{
+  "name": "ai-auto-cropper",
+  "version": "1.0.0",
+  "description": "Free remote MCP server & local web tools to split album scans and trim photo borders.",
+  "author": {
+    "name": "AI Auto Cropper",
+    "email": "support@aiautocropper.com",
+    "url": "https://aiautocropper.com"
+  },
+  "homepage": "https://aiautocropper.com",
+  "license": "MIT",
+  "keywords": [
+    "auto-cropper",
+    "photo-scan",
+    "album-scan",
+    "border-trim",
+    "pdf-image-cropper",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "commands": [
+    "./commands/split-scan.md",
+    "./commands/trim-borders.md"
+  ],
+  "skills": [
+    "./skills/ai-auto-cropper"
+  ]
+}

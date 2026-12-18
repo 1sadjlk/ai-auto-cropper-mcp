@@ -1,0 +1,15 @@
+{
+  "name": "ai-auto-cropper-marketplace",
+  "owner": {
+    "name": "AI Auto Cropper",
+    "email": "support@aiautocropper.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-auto-cropper",
+      "source": "./",
+      "description": "Free remote MCP server & local web tools to split album scans and trim photo borders.",
+      "version": "1.0.0"
+    }
+  ]
+}
